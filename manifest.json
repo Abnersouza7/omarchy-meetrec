@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "abner.meetrec",
+  "name": "meetrec",
+  "version": "1.0.0",
+  "author": "Abner Gabriel de Souza",
+  "license": "MIT",
+  "homepage": "https://github.com/Abnersouza7/omarchy-meetrec",
+  "repository": "https://github.com/Abnersouza7/omarchy-meetrec",
+  "description": "Bar widget for meetrec, a local call recorder with live GPU transcription. Shows recording state, starts/stops recordings and lists past calls. Requires the meetrec user service (github.com/Abnersouza7/meetrec).",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "Panel.qml" },
+  "barWidget": {
+    "displayName": "meetrec",
+    "description": "Call recorder status. Click opens the panel, middle click starts or stops a recording.",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
